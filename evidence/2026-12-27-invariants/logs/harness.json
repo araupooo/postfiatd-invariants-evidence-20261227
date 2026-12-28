@@ -1,0 +1,440 @@
+{
+  "cases": [
+    {
+      "case": "fee below authorized",
+      "expected": "True",
+      "id": "FEE01",
+      "observed": "True",
+      "result": "PASS",
+      "stage": "fee"
+    },
+    {
+      "case": "fee equals authorized",
+      "expected": "True",
+      "id": "FEE02",
+      "observed": "True",
+      "result": "PASS",
+      "stage": "fee"
+    },
+    {
+      "case": "fee above authorized",
+      "expected": "False",
+      "id": "FEE03",
+      "observed": "False",
+      "result": "PASS",
+      "stage": "fee"
+    },
+    {
+      "case": "negative fee",
+      "expected": "False",
+      "id": "FEE04",
+      "observed": "False",
+      "result": "PASS",
+      "stage": "fee"
+    },
+    {
+      "case": "fee equals INITIAL_XRP",
+      "expected": "False",
+      "id": "FEE05",
+      "observed": "False",
+      "result": "PASS",
+      "stage": "fee"
+    },
+    {
+      "case": "zero fee, zero authorized",
+      "expected": "True",
+      "id": "FEE06",
+      "observed": "True",
+      "result": "PASS",
+      "stage": "fee"
+    },
+    {
+      "case": "net destruction equals fee",
+      "expected": "True",
+      "id": "XNC01",
+      "observed": "True",
+      "result": "PASS",
+      "stage": "xrp-not-created"
+    },
+    {
+      "case": "net creation",
+      "expected": "False",
+      "id": "XNC02",
+      "observed": "False",
+      "result": "PASS",
+      "stage": "xrp-not-created"
+    },
+    {
+      "case": "destruction exceeds fee",
+      "expected": "False",
+      "id": "XNC03",
+      "observed": "False",
+      "result": "PASS",
+      "stage": "xrp-not-created"
+    },
+    {
+      "case": "destruction below fee",
+      "expected": "False",
+      "id": "XNC04",
+      "observed": "False",
+      "result": "PASS",
+      "stage": "xrp-not-created"
+    },
+    {
+      "case": "zero net, zero fee",
+      "expected": "True",
+      "id": "XNC05",
+      "observed": "True",
+      "result": "PASS",
+      "stage": "xrp-not-created"
+    },
+    {
+      "case": "ordinary native balance",
+      "expected": "True",
+      "id": "BAL01",
+      "observed": "True",
+      "result": "PASS",
+      "stage": "balance"
+    },
+    {
+      "case": "zero balance allowed",
+      "expected": "True",
+      "id": "BAL02",
+      "observed": "True",
+      "result": "PASS",
+      "stage": "balance"
+    },
+    {
+      "case": "negative balance",
+      "expected": "False",
+      "id": "BAL03",
+      "observed": "False",
+      "result": "PASS",
+      "stage": "balance"
+    },
+    {
+      "case": "balance above INITIAL_XRP",
+      "expected": "False",
+      "id": "BAL04",
+      "observed": "False",
+      "result": "PASS",
+      "stage": "balance"
+    },
+    {
+      "case": "non-native balance on account root",
+      "expected": "False",
+      "id": "BAL05",
+      "observed": "False",
+      "result": "PASS",
+      "stage": "balance"
+    },
+    {
+      "case": "XRP for IOU",
+      "expected": "True",
+      "id": "OFF01",
+      "observed": "True",
+      "result": "PASS",
+      "stage": "offer"
+    },
+    {
+      "case": "IOU for XRP",
+      "expected": "True",
+      "id": "OFF02",
+      "observed": "True",
+      "result": "PASS",
+      "stage": "offer"
+    },
+    {
+      "case": "XRP for XRP",
+      "expected": "False",
+      "id": "OFF03",
+      "observed": "False",
+      "result": "PASS",
+      "stage": "offer"
+    },
+    {
+      "case": "negative taker pays",
+      "expected": "False",
+      "id": "OFF04",
+      "observed": "False",
+      "result": "PASS",
+      "stage": "offer"
+    },
+    {
+      "case": "negative taker gets",
+      "expected": "False",
+      "id": "OFF05",
+      "observed": "False",
+      "result": "PASS",
+      "stage": "offer"
+    },
+    {
+      "case": "positive XRP escrow",
+      "expected": "True",
+      "id": "ESC01",
+      "observed": "True",
+      "result": "PASS",
+      "stage": "escrow"
+    },
+    {
+      "case": "zero XRP escrow",
+      "expected": "False",
+      "id": "ESC02",
+      "observed": "False",
+      "result": "PASS",
+      "stage": "escrow"
+    },
+    {
+      "case": "negative XRP escrow",
+      "expected": "False",
+      "id": "ESC03",
+      "observed": "False",
+      "result": "PASS",
+      "stage": "escrow"
+    },
+    {
+      "case": "escrow at INITIAL_XRP",
+      "expected": "False",
+      "id": "ESC04",
+      "observed": "False",
+      "result": "PASS",
+      "stage": "escrow"
+    },
+    {
+      "case": "no deletion, ordinary tx",
+      "expected": "True",
+      "id": "DEL01",
+      "observed": "True",
+      "result": "PASS",
+      "stage": "account-delete"
+    },
+    {
+      "case": "deletion by ordinary tx",
+      "expected": "False",
+      "id": "DEL02",
+      "observed": "False",
+      "result": "PASS",
+      "stage": "account-delete"
+    },
+    {
+      "case": "must-delete succeeds, one deleted",
+      "expected": "True",
+      "id": "DEL03",
+      "observed": "True",
+      "result": "PASS",
+      "stage": "account-delete"
+    },
+    {
+      "case": "must-delete succeeds, none deleted",
+      "expected": "False",
+      "id": "DEL04",
+      "observed": "False",
+      "result": "PASS",
+      "stage": "account-delete"
+    },
+    {
+      "case": "must-delete succeeds, two deleted",
+      "expected": "False",
+      "id": "DEL05",
+      "observed": "False",
+      "result": "PASS",
+      "stage": "account-delete"
+    },
+    {
+      "case": "may-delete succeeds, one deleted",
+      "expected": "True",
+      "id": "DEL06",
+      "observed": "True",
+      "result": "PASS",
+      "stage": "account-delete"
+    },
+    {
+      "case": "must-delete tec result, one deleted",
+      "expected": "False",
+      "id": "DEL07",
+      "observed": "False",
+      "result": "PASS",
+      "stage": "account-delete"
+    },
+    {
+      "case": "same type before and after",
+      "expected": "True",
+      "id": "TYP01",
+      "observed": "True",
+      "result": "PASS",
+      "stage": "entry-type"
+    },
+    {
+      "case": "type changes in place",
+      "expected": "False",
+      "id": "TYP02",
+      "observed": "False",
+      "result": "PASS",
+      "stage": "entry-type"
+    },
+    {
+      "case": "invalid type added",
+      "expected": "False",
+      "id": "TYP03",
+      "observed": "False",
+      "result": "PASS",
+      "stage": "entry-type"
+    },
+    {
+      "case": "single IOU trust line",
+      "expected": "True",
+      "id": "TRU01",
+      "observed": "True",
+      "result": "PASS",
+      "stage": "trust-line"
+    },
+    {
+      "case": "single XRP trust line",
+      "expected": "False",
+      "id": "TRU02",
+      "observed": "False",
+      "result": "PASS",
+      "stage": "trust-line"
+    },
+    {
+      "case": "XRP line visited before IOU line",
+      "expected": "True",
+      "id": "TRU03",
+      "observed": "True",
+      "result": "PASS",
+      "stage": "trust-line"
+    },
+    {
+      "case": "IOU line visited before XRP line",
+      "expected": "False",
+      "id": "TRU04",
+      "observed": "False",
+      "result": "PASS",
+      "stage": "trust-line"
+    },
+    {
+      "case": "deep freeze with freeze",
+      "expected": "True",
+      "id": "DEP01",
+      "observed": "True",
+      "result": "PASS",
+      "stage": "deep-freeze"
+    },
+    {
+      "case": "low deep freeze without freeze",
+      "expected": "False",
+      "id": "DEP02",
+      "observed": "False",
+      "result": "PASS",
+      "stage": "deep-freeze"
+    },
+    {
+      "case": "bad line visited before clean line",
+      "expected": "True",
+      "id": "DEP03",
+      "observed": "True",
+      "result": "PASS",
+      "stage": "deep-freeze"
+    },
+    {
+      "case": "all finalizers pass",
+      "expected": "('tesSUCCESS', 24)",
+      "id": "AGG01",
+      "observed": "('tesSUCCESS', 24)",
+      "result": "PASS",
+      "stage": "aggregate"
+    },
+    {
+      "case": "first finalizer fails, rest still run",
+      "expected": "('tecINVARIANT_FAILED', 24)",
+      "id": "AGG02",
+      "observed": "('tecINVARIANT_FAILED', 24)",
+      "result": "PASS",
+      "stage": "aggregate"
+    },
+    {
+      "case": "tec claim result, one failure",
+      "expected": "('tecINVARIANT_FAILED', 2)",
+      "id": "AGG03",
+      "observed": "('tecINVARIANT_FAILED', 2)",
+      "result": "PASS",
+      "stage": "aggregate"
+    },
+    {
+      "case": "exception inside invariant check",
+      "expected": "('tecINVARIANT_FAILED', 2)",
+      "id": "AGG04",
+      "observed": "('tecINVARIANT_FAILED', 2)",
+      "result": "PASS",
+      "stage": "aggregate"
+    },
+    {
+      "case": "first failure from tesSUCCESS",
+      "expected": "'tecINVARIANT_FAILED'",
+      "id": "CON01",
+      "observed": "'tecINVARIANT_FAILED'",
+      "result": "PASS",
+      "stage": "consequence"
+    },
+    {
+      "case": "failure on fee-only retry",
+      "expected": "'tefINVARIANT_FAILED'",
+      "id": "CON02",
+      "observed": "'tefINVARIANT_FAILED'",
+      "result": "PASS",
+      "stage": "consequence"
+    },
+    {
+      "case": "failure already tef",
+      "expected": "'tefINVARIANT_FAILED'",
+      "id": "CON03",
+      "observed": "'tefINVARIANT_FAILED'",
+      "result": "PASS",
+      "stage": "consequence"
+    },
+    {
+      "case": "clean first pass applies",
+      "expected": "('tesSUCCESS', True)",
+      "id": "CON04",
+      "observed": "('tesSUCCESS', True)",
+      "result": "PASS",
+      "stage": "consequence"
+    },
+    {
+      "case": "first fail, fee-only retry passes, tec stands",
+      "expected": "('tecINVARIANT_FAILED', True)",
+      "id": "CON05",
+      "observed": "('tecINVARIANT_FAILED', True)",
+      "result": "PASS",
+      "stage": "consequence"
+    },
+    {
+      "case": "first fail, fee-only retry fails",
+      "expected": "('tefINVARIANT_FAILED', False)",
+      "id": "CON06",
+      "observed": "('tefINVARIANT_FAILED', False)",
+      "result": "PASS",
+      "stage": "consequence"
+    },
+    {
+      "case": "reset itself returns tec claim, recheck passes",
+      "expected": "('tecINVARIANT_FAILED', True)",
+      "id": "CON07",
+      "observed": "('tecINVARIANT_FAILED', True)",
+      "result": "PASS",
+      "stage": "consequence"
+    },
+    {
+      "case": "reset returns tef, no recheck, not applied",
+      "expected": "('tefINTERNAL', False)",
+      "id": "CON08",
+      "observed": "('tefINTERNAL', False)",
+      "result": "PASS",
+      "stage": "consequence"
+    }
+  ],
+  "digest_sha256": "fb81744b377b8a9eee620391b74eb75cfa5a41251b391d848560fe7c22b2028d",
+  "model": "synthetic; does not execute postfiatd",
+  "passed": 54,
+  "total": 54
+}

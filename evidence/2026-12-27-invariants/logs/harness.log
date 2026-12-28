@@ -1,0 +1,57 @@
+FEE01 fee PASS expected=True observed=True
+FEE02 fee PASS expected=True observed=True
+FEE03 fee PASS expected=False observed=False
+FEE04 fee PASS expected=False observed=False
+FEE05 fee PASS expected=False observed=False
+FEE06 fee PASS expected=True observed=True
+XNC01 xrp-not-created PASS expected=True observed=True
+XNC02 xrp-not-created PASS expected=False observed=False
+XNC03 xrp-not-created PASS expected=False observed=False
+XNC04 xrp-not-created PASS expected=False observed=False
+XNC05 xrp-not-created PASS expected=True observed=True
+BAL01 balance PASS expected=True observed=True
+BAL02 balance PASS expected=True observed=True
+BAL03 balance PASS expected=False observed=False
+BAL04 balance PASS expected=False observed=False
+BAL05 balance PASS expected=False observed=False
+OFF01 offer PASS expected=True observed=True
+OFF02 offer PASS expected=True observed=True
+OFF03 offer PASS expected=False observed=False
+OFF04 offer PASS expected=False observed=False
+OFF05 offer PASS expected=False observed=False
+ESC01 escrow PASS expected=True observed=True
+ESC02 escrow PASS expected=False observed=False
+ESC03 escrow PASS expected=False observed=False
+ESC04 escrow PASS expected=False observed=False
+DEL01 account-delete PASS expected=True observed=True
+DEL02 account-delete PASS expected=False observed=False
+DEL03 account-delete PASS expected=True observed=True
+DEL04 account-delete PASS expected=False observed=False
+DEL05 account-delete PASS expected=False observed=False
+DEL06 account-delete PASS expected=True observed=True
+DEL07 account-delete PASS expected=False observed=False
+TYP01 entry-type PASS expected=True observed=True
+TYP02 entry-type PASS expected=False observed=False
+TYP03 entry-type PASS expected=False observed=False
+TRU01 trust-line PASS expected=True observed=True
+TRU02 trust-line PASS expected=False observed=False
+TRU03 trust-line PASS expected=True observed=True
+TRU04 trust-line PASS expected=False observed=False
+DEP01 deep-freeze PASS expected=True observed=True
+DEP02 deep-freeze PASS expected=False observed=False
+DEP03 deep-freeze PASS expected=True observed=True
+AGG01 aggregate PASS expected=('tesSUCCESS', 24) observed=('tesSUCCESS', 24)
+AGG02 aggregate PASS expected=('tecINVARIANT_FAILED', 24) observed=('tecINVARIANT_FAILED', 24)
+AGG03 aggregate PASS expected=('tecINVARIANT_FAILED', 2) observed=('tecINVARIANT_FAILED', 2)
+AGG04 aggregate PASS expected=('tecINVARIANT_FAILED', 2) observed=('tecINVARIANT_FAILED', 2)
+CON01 consequence PASS expected='tecINVARIANT_FAILED' observed='tecINVARIANT_FAILED'
+CON02 consequence PASS expected='tefINVARIANT_FAILED' observed='tefINVARIANT_FAILED'
+CON03 consequence PASS expected='tefINVARIANT_FAILED' observed='tefINVARIANT_FAILED'
+CON04 consequence PASS expected=('tesSUCCESS', True) observed=('tesSUCCESS', True)
+CON05 consequence PASS expected=('tecINVARIANT_FAILED', True) observed=('tecINVARIANT_FAILED', True)
+CON06 consequence PASS expected=('tefINVARIANT_FAILED', False) observed=('tefINVARIANT_FAILED', False)
+CON07 consequence PASS expected=('tecINVARIANT_FAILED', True) observed=('tecINVARIANT_FAILED', True)
+CON08 consequence PASS expected=('tefINTERNAL', False) observed=('tefINTERNAL', False)
+model: synthetic, does not execute postfiatd
+passed 54/54
+digest_sha256 fb81744b377b8a9eee620391b74eb75cfa5a41251b391d848560fe7c22b2028d
