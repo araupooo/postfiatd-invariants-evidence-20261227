@@ -1,0 +1,22 @@
+Clean-clone rerun transcript, 2026-12-27 (local)
+================================================
+
+Source tree committed as 87db1350b8c171ee34562289331c632e682b0738
+(harness, logs, report, index, pin script, workflows, README, ci-evidence;
+this transcript and MANIFEST.sha256 were added in the following commit).
+
+$ git clone -q <pack-invariants> /tmp/night27-inv-clean
+$ cd /tmp/night27-inv-clean
+$ EV=evidence/2026-12-27-invariants
+$ python3 "$EV/harness/model.py" /tmp/inv-clean.json > /tmp/inv-clean.log
+harness_exit:0
+$ diff "$EV/logs/harness.json" /tmp/inv-clean.json && echo JSON_IDENTICAL
+JSON_IDENTICAL
+$ diff "$EV/logs/harness.log" /tmp/inv-clean.log && echo LOG_IDENTICAL
+LOG_IDENTICAL
+$ tail -2 /tmp/inv-clean.log
+passed 54/54
+digest_sha256 fb81744b377b8a9eee620391b74eb75cfa5a41251b391d848560fe7c22b2028d
+
+Result: clean-clone harness output is byte-identical to the recorded
+logs/harness.json and logs/harness.log.
